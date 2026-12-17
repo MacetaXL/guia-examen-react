@@ -1,4 +1,4 @@
-# Guía para tontos — Examen React (P2)
+# Guía — Examen React (P2)
 
 > **La regla de oro:** lo que la persona ESCRIBE o ELIGE → `useState`. Lo que viene de la API → `useEffect` + `fetch`. Lo que se ve en TODA la app (usuario logueado, historial, carrito) → **Context** + `localStorage`. Los nombres **NUNCA** de memoria: se copian del JSON, del `value` del contexto o del JS viejo.
 
